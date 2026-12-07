@@ -1,25 +1,24 @@
-#Sum of numbers from 1 to 10
-sum=0
-for i in range(11):
-    sum+=i
-print(sum)
+# Sum of list of numbers
+numbers=[3,6,1,9,5]
 
-# Even numbers from 0 to 50
+print(sum(numbers))
 
-for i in range(51):
-    if i%2==0:
-        print(i)
-    else:
-        continue
+#tuple of cities
+cities=("Hyderabad", "Bangalore", "Chennai", "Mumbai","Kolkata")
 
-#Multiplication 7 table
-number = 7
-for i in range(11):
-    result = number * i
-    print(number, "x" ,i, "=", result)
+print(cities[2])
 
-#Number from 10 to 1 in reverse order
-num=10
-while num>=1:
-    print(num)
-    num-=1
+#set of numbers
+
+values ={1,3,2,3,2,3,2,5,1,444,66,3,566,66,9,7,77,8,5,4,3,2,1,0}
+
+print(values)
+
+# employee dictionary
+employee={"name": "goutham", "age": 25, "salary": 50000, "department":"IT"}
+
+print(employee)
+
+employee["location"]="Hyderabad"
+
+print(employee)
