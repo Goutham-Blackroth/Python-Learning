@@ -1,18 +1,25 @@
-a = 50
-b= 20
+#Sum of numbers from 1 to 10
+sum=0
+for i in range(11):
+    sum+=i
+print(sum)
 
-print(a+b)
+# Even numbers from 0 to 50
 
-print(a-b)
+for i in range(51):
+    if i%2==0:
+        print(i)
+    else:
+        continue
 
-print(a*b)
+#Multiplication 7 table
+number = 7
+for i in range(11):
+    result = number * i
+    print(number, "x" ,i, "=", result)
 
-print(a/b)
-
-print(a%b)
-
-print(a>b)
-
-print(a==b)
-
-print(a>10 and b>10)
+#Number from 10 to 1 in reverse order
+num=10
+while num>=1:
+    print(num)
+    num-=1
